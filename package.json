@@ -1,0 +1,48 @@
+{
+  "name": "@cassets/form-pipeline",
+  "version": "0.1.0",
+  "description": "Zero-config form pipeline for React with automatic DOM reading, coercion, validation, and file handling.",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+     "types": "./dist/index.d.ts",
+     "import": "./dist/index.mjs",
+     "require": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "react": ">=17",
+    "zod": ">=3"
+  },
+  "peerDependenciesMeta": {
+    "zod": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@types/react": "^18",
+    "esbuild": "^0.28.2",
+    "react": "^18",
+    "tsup": "^8.5.1",
+    "typescript": "^5",
+    "zod": "^3"
+  },
+  "keywords": [
+    "react",
+    "form",
+    "validation",
+    "pipeline",
+    "typescript"
+  ],
+  "author": "Vivek Rao Bhosale",
+  "license": "MIT"
+}
